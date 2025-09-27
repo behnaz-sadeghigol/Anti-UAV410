@@ -1,0 +1,4 @@
+data/
+annos/
+__pycache__/
+*.pyc
